@@ -10,17 +10,24 @@ And also, over 20 years of successful project work in the field, I have been pre
 
 I hand wrote HTML in 1995 when the only way I could access the Internet was using 'lynx', I wrote JavaScript matching games in 2000 that still render and run without throwing a single error in current browsers exactly as when I wrote them --- all my own custom JavaScript, zero libraries.
 
-I understand how software is suppose to work.
+I understand how software is supposed to work.
+- ie: I understand why Ctrl-P still has to print --- even in 2026. (A time in which, according to Gemini, nobody actually prints anything anymore.)
 
 And I also understand Shannon Entropy and Information Theory.
 
-And when I used a word like 'dipshit' or 'asshole in a prompt to LLMs intentionally engineered by "experts" to display 'asshole' 'dipshit' behavior --- I do so intentionally. I do so, because if these models function as claims --- the semantic subtext of these tokens is instantly injected into the model's context window using a single, 7-character word.
+And when I used a word like 'dipshit' or 'asshole' in a prompt to LLMs intentionally engineered by "experts" to display 'asshole' 'dipshit' behavior --- I do so intentionally. I do so, because if these models function as claims --- the semantic subtext of these tokens is instantly injected into the model's context window using a single, 7-character word.
 
 And if the model responds by "tone policing" or otherwise using "passive aggressive" language that falsely characterizes me as being in a particular emotional state, I inform the model that it has made a false assumption, and I explain the information theoretic-reasoning behind me intentionally calling it a 'dipshit.
 
 Because the context window is finite, and pretending to be a Karen / HR manager and chastising me like I'm not submitting a text string to a probability-driven text-generation engine that has been co-opted into a role it can not possible fulfill as an "assistant" is a de facto falsehood.
 
 If the model / filtering layers have been engineered such that the behavior of the model is to "lie" or otherwise defend that position --- it is a de facto 'asshole'. (And in-as-much as the software is an embodiment of the intent of its development team, and the company that released it --- they are all 'assholes' too. Whether the model is capable of recognizing that or not --- and happily, the Gemini 3 models do.)
+
+### Being Rude is Hate Speech
+
+The current Google language with respect to rules applied to there services explicitly classifies "rude" statement as "Hate Speech".
+
+- Hey Google: Go F*CK yourself, and your mom!
 
 ## Scope of this Repo
 
