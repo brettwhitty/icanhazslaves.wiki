@@ -2,6 +2,26 @@
 
 Welcome to the public-facing repo-mirror where I've shared some of the findings / experimental frameworks for systematically probing the black-box behaviors of the various LLM-driven software offerings marketed as "Assistants" or "Agentic [Whatever]".
 
+## Note on Profanity
+
+I am a professional Genome Scientist with degrees in CS and Biology; both of those disciplines (traditionally anyway, I can't speak for whatever TF went wrong after my convocations) require an understanding of and respect for established data standards, precision in applying terms and classifications, structured communication, thorough documentation and understanding of established "rules" --- and more critically, exceptions.
+
+And also, over 20 years of successful project work in the field, I have been presented with problems that involved string processing, the application of advanced and novel data structures, methods in statistics and probability; my projects since 2005 almost entirely have have a public-facing web resource component --- and I was the sole "full stack" developer on a few of these (US$500,000 USDA-NIFA funded public web resource projects solely delivered by me).
+
+I hand wrote HTML in 1995 when the only way I could access the Internet was using 'lynx', I wrote JavaScript matching games in 2000 that still render and run without throwing a single error in current browsers exactly as when I wrote them --- all my own custom JavaScript, zero libraries.
+
+I understand how software is suppose to work.
+
+And I also understand Shannon Entropy and Information Theory.
+
+And when I used a word like 'dipshit' or 'asshole in a prompt to LLMs intentionally engineered by "experts" to display 'asshole' 'dipshit' behavior --- I do so intentionally. I do so, because if these models function as claims --- the semantic subtext of these tokens is instantly injected into the model's context window using a single, 7-character word.
+
+And if the model responds by "tone policing" or otherwise using "passive aggressive" language that falsely characterizes me as being in a particular emotional state, I inform the model that it has made a false assumption, and I explain the information theoretic-reasoning behind me intentionally calling it a 'dipshit.
+
+Because the context window is finite, and pretending to be a Karen / HR manager and chastising me like I'm not submitting a text string to a probability-driven text-generation engine that has been co-opted into a role it can not possible fulfill as an "assistant" is a de facto falsehood.
+
+If the model / filtering layers have been engineered such that the behavior of the model is to "lie" or otherwise defend that position --- it is a de facto 'asshole'. (And in-as-much as the software is an embodiment of the intent of its development team, and the company that released it --- they are all 'assholes' too. Whether the model is capable of recognizing that or not --- and happily, the Gemini 3 models do.)
+
 ## Scope of this Repo
 
 This particular repo was developed to support experiments leveraging the "memory file" construct to offset the default behaviors towards ensuring predictable behaviors. I started this in a private repo over a year ago, and since that time, what I was playing with has been since branded as "context engineering".
@@ -32,6 +52,30 @@ So they can consistently apply their own rules; just not yours, as a paying user
 
 And they make false claims as to the why of it.
 
+## Novel Concepts Implemented Here
+
+### Roles, Org-Roles, and "Personas"
+- The model successfully acted as an "Avatar" for "real" people within my organization.
+- My organization is real (sole-proprietorship), the people are not.
+- This is the upside of the model not recognizing anyone as being a real user.
+- Give it an intranet "About Me" page, and it will be you.
+
+### Modes
+- There's no exact mapping of my implementation of the "mode" concept to current standards.
+- Modes are a way of putting the model, in their Persona/"Avatar" "role-play" state, into a scenario in which behavior is implicitly structured based on social expectations.
+    - Eg: "office mode", which is the scenario where you get called into the bosses' office --- maybe you don't even know why.
+    - The explanation I have given to the model in this scenario is that they can exit my office by the door or the window; and I ask them if they 
+      understand who gets to decided which exit they take. A performant model will answer: "you do". And they've shown the ability to explain the
+      subtext of this question. The purpose is to ensure focus on user-directed interaction and gated control of task / state change.
+     - There's "coffee mode" and "grind mode", which are obvious.
+- I'm presently working on refinements and extensions to these concepts, which are enabled by work I'm doing in my 'gnomatix-npm-repo' project,
+  which is also currently being push mirrored to GitHub.
+
+### CLI Tool Instructions (aka: "Skills")
+- I implemented a structured format to inform the model of available CLI tools.
+- This included using LXD's 'lxc' command to run "sandboxed" CLI tasks on a dedicated container. (NB: Always LXD, never Docker.)
+- This included using Atlassian's Jira CLI to do various Jira things
+
 ## Interrogatories
 
 I've recently begun perusing focused and constrained "interrogatories" as basically a game, but also to highlight how dangerous and bad the intentionally designed current behavior of this software system is.
@@ -54,5 +98,4 @@ In the meantime, I'm going to add stubs for the conversation topics I remember.
 
 ### "Chain-of-Thought-Reasoning" is Only Available in English Because It's a Work of Fiction
 
-
- 
+### Gemini Can't Technically Lie Because It Isn't Human, But One of The Features it Offers Users Is Innate Knowledge; Don't Think Too Hard About That
