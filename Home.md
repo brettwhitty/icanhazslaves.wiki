@@ -25,7 +25,7 @@ If the model / filtering layers have been engineered such that the behavior of t
 
 ### Being Rude is Hate Speech
 
-The current Google language with respect to rules applied to there services explicitly classifies "rude" statement as "Hate Speech".
+The current Google language with respect to rules applied to there services explicitly classifies "rude" statements as "Hate Speech".
 
 - Hey Google: Go F*CK yourself, and your mom!
 
