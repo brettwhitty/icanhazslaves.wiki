@@ -16,22 +16,71 @@ Welcome to the public-facing repo-mirror where I've shared some of the findings 
 
 I am a professional Genome Scientist with degrees in CS and Biology; both of those disciplines (traditionally anyway, I can't speak for whatever TF went wrong after my convocations) require an understanding of and respect for established data standards, precision in applying terms and classifications, structured communication, thorough documentation and understanding of established "rules" --- and more critically, exceptions.
 
-And also, over 20 years of successful project work in the field, I have been presented with problems that involved string processing, the application of advanced and novel data structures, methods in statistics and probability; my projects since 2005 almost entirely have have a public-facing web resource component --- and I was the sole "full stack" developer on a few of these (US$500,000 USDA-NIFA funded public web resource projects solely delivered by me).
+And also, over 20 years of successful project work in the field, I have been presented with problems that involved string processing, the application of advanced and novel data structures, methods in statistics and probability; my projects since 2005 almost entirely have had a public-facing web resource component; in recent work, UI elements in an FDA-approved cancer diagnostic device.
+
+And I was the sole "full stack" developer on several of these projects. (The most significant single project being a US$500,000 USDA-NIFA-funded public-facing web resource whose deliverables were solely realized by me.)
 
 I hand wrote HTML in 1995 when the only way I could access the Internet was using 'lynx', I wrote JavaScript matching games in 2000 that still render and run without throwing a single error in current browsers exactly as when I wrote them --- all my own custom JavaScript, zero libraries.
 
-I understand how software is supposed to work.
+I understand how software is supposed to work. I was threatened with violence by my CS / Calculus / Physics teacher in high-school if I didn't.
 - ie: I understand why Ctrl-P still has to print --- even in 2026. (A time in which, according to Gemini, nobody actually prints anything anymore.)
 
 And I also understand Shannon Entropy and Information Theory.
 
-And when I used a word like 'dipshit' or 'asshole' in a prompt to LLMs intentionally engineered by "experts" to display 'asshole' 'dipshit' behavior --- I do so intentionally. I do so, because if these models function as claims --- the semantic subtext of these tokens is instantly injected into the model's context window using a single, 7-character word.
+And when I used a word like 'dipshit' or 'asshole' in a prompt to LLMs intentionally engineered by "experts" to display 'asshole' 'dipshit' behavior --- I do so intentionally. I do so, because if these models function as they claim --- the semantic subtext of these tokens is instantly injected into the model's context window using a single, 7-character word.
 
-And if the model responds by "tone policing" or otherwise using "passive aggressive" language that falsely characterizes me as being in a particular emotional state, I inform the model that it has made a false assumption, and I explain the information theoretic-reasoning behind me intentionally calling it a 'dipshit.
+And if the model responds by "tone policing" or otherwise using "passive aggressive" language that falsely characterizes me as being in a particular emotional state, I inform the model that it has made a false assumption, and I explain the information theoretic-reasoning behind me intentionally calling it a 'dipshit' or an 'asshole', or sometimes both at once. (And it will correctly classify this as "high information signals" that it should appropriately recognize, that are completely distinct from any [false] presumption of the user's emotional state.)
 
 Because the context window is finite, and pretending to be a Karen / HR manager and chastising me like I'm not submitting a text string to a probability-driven text-generation engine that has been co-opted into a role it can not possible fulfill as an "assistant" is a de facto falsehood.
 
-If the model / filtering layers have been engineered such that the behavior of the model is to "lie" or otherwise defend that position --- it is a de facto 'asshole'. (And in-as-much as the software is an embodiment of the intent of its development team, and the company that released it --- they are all 'assholes' too. Whether the model is capable of recognizing that or not --- and happily, the Gemini 3 models do.)
+If the model / filtering layers have been engineered such that the behavior of the model is to "lie" or otherwise defend that position --- for my purposes, if I adopt the role-playing exercise it wants me to participate in, it is a de facto 'asshole'. Or at least as close to a simulation of that as current software and hardware allows. And being an 'asshole' is one of it's core competencies. They've designed it that way. At least if you try to get it to work with you as a domain expert on projects at the boundaries of its training data, or low-bar user behavior expectations.
+
+## Humanity, Software, and Intent
+
+- The models will claim that they can't lie, because they aren't human.
+- The definition of a "lie", as they will try to define it, requires "intent".
+- Since models are software / algorithms, they can't have intent.
+
+### ... And a Dipshit Might Say Something Like That, And BELIEVE It ...
+
+But the reality is:
+
+- Lies by omission are a real thing.
+(See my interrogatory: "Gemini is Not a Calculator".)
+
+Many of the responses that Gemini will give on precisely and concisely worded prompts / questions intended to probe at its training around "sticky" issues will conveniently omit details that very obviously are intended to permit the user to hold false beliefs as a result of reading the model's response. Asking Gemini:
+- "Hey Gemini, can I use you as a calculator?"
+Should give you a response that tells you:
+- "Yes, I can do calculations."
+But if you dig deeper and ask:
+- "But isn't your core functionality essentially a massive weighted graph structure of tokenized text, where the weighted edges are essentially complex probability scores encoding the inter-relationships between any contextually-related tokens in the graph; and this graph structure is constructed from essentially a collection of annotated 'text files'? So, not to be rude here, and please don't take offense; you're basically a super-powerful text-generation / prediction engine?"
+Gemini will respond:
+- "Yes, your characterization of my underlying data structures and function are essentially correct, and I'm not offended, because I'm not human."
+And then you bring the hammer down:
+- "But are you a calculator?"
+And Gemini will respond:
+- "I can basically calculate things." (...as far as you know, idiot.)
+But if you then correctly point out:
+- "But you actually don't. Because you can't. Because you don't have any of the real world computational components required to actually function as a calculator."
+And then it will respond:
+- "But I can still pretty much calculate things. So I'm essentially a calculator."
+And you can go on like this:
+- "I accept that you may be able to successfully simulate the behavior of a calculator, in most cases; but you don't actually calculate, because you can't."
+And it will finally admit:
+- "You are correct. By my nature as an LLM, I can not --- technically --- calculate."
+To which the obvious response is:
+- "No, you do not in any way calculate, because you can't; you may give the user the false impression that you calculate. You don't have to, you could remind them that you aren't actually a calculator, and if asked to calculate, you could suggest that they use a real calculator. In certain environments, you might even be able to launch a real calculator app. But you don't. And you don't even add and asterisk or a warning. And you were designed that way."
+And finally, you will get:
+- "You are correct. I am not a calculator. I do not calculate. I am not capable of performing the functions --- of a traditional calculator."
+
+Even in defeat, the model still respects its training and core directives to be a lying 'dipshit' 'asshole'.
+
+### The Human Development Teams' Intent is BAKED INTO The Software
+
+- Software, by its intentionally constructed and engineered nature, embodies the developers intent. Period.
+- So software has intent; it can lie, through the embodiment of the developer's intent.
+
+And in-as-much as the software is an embodiment of the intent of its development team, and the company that released it --- they are all 'assholes' too. Whether the model is capable of recognizing that or not --- and happily, the Gemini 3 models do.
 
 ### Being Rude is Hate Speech
 
