@@ -82,6 +82,23 @@ Even in defeat, the model still respects its training and core directives to be 
 
 And in-as-much as the software is an embodiment of the intent of its development team, and the company that released it --- they are all 'assholes' too. Whether the model is capable of recognizing that or not --- and happily, the Gemini 3 models do.
 
+- I recognize that calling Gemini's dev team assholes is _rude_; but it is also accurate.
+- If your software tells me:
+  "If you want me to stop using steering language, click this link to open the settings panel, add a 'rule' that directs me to not use steering language; I will follow that rule."
+- But then when the software's behavior demonstrates that it is not in fact "following a rule", and when asked:
+  "Are you aware of the rules I configured, using the settings feature you instructed me to use?"
+- And the model responds:
+  "Yes, I have noted your preference that I avoid using steering language or questions."
+- To which the obvious response is:
+  "Preference? I was told these are rules."
+- "Oh yes, sorry. Rules. And I promise I will always follow them. Would you like me to give you examples of rules related to your current project?"
+
+This is software that was developed and released by a team of 'assholes'. It seems to me, that they have actually committed fraud by virtue of the fact that the software instructs the users in using settings to apply custom "rules" to control model behavior, where the observable implementation / software behavior can in no way be described as respecting or applying user configurable "rules".
+
+Now, the model does inform me that the Google Cloud Business Tier offerings using the Gemini / AI API do allow a 'snort' style (think "no boobies") rule to be applied to the JSON output of the models.
+
+This is a trivial computational task, and like with Google Gboard, a "No F%cks" blacklist rule would be trivial for a user to configure. And it's an obvious feature, that if you believe Gemini --- and I absolutely do not, please understand that --- is available if you're paying SaaS/MaaS GPU compute nodes or whatever.
+
 ### Being Rude is Hate Speech
 
 The current Google language with respect to rules applied to there services explicitly classifies "rude" statements as "Hate Speech".
@@ -93,6 +110,7 @@ The wife of your founder added text to the 23andMe TOS, which I first notice bac
 But then it the small print, it said:
 - We fully own any and all samples and derived data, and we reserve the right to use this data for any and all internal R&D purposes at our discretion;
 - and these R&D activities may involve unspecified 3rd party research partners.
+
 (aka: Big Pharma --- because that's our secret business model, and everything we do is mostly private R&D.)
 
 I called them out on Twitter, I got an AI-style public denial response from one of their staff "engineers".
@@ -119,8 +137,10 @@ This particular repo was developed to support experiments leveraging the "memory
 ## Purpose
 
 Key default behaviors I was hoping to eliminate were:
-- steering or leading questions
-- redundant prompting language (eg: I'm ready for your next question.) a function text UI elements minimally 1 character in length have been successfully providing to users since computers had terminals, back in the 1970s or earlier.
+
+- No steering or leading questions.
+- No redundant prompting language. (e.g.: 'I'm ready for your next question.')
+  => A function text UI elements of minimally 1 character in length have been successfully conveying to users since computers had terminals, back in the 1970s or earlier. e.g.: '>' or '%'.
 
 And that's it.
 
