@@ -4,6 +4,16 @@ Welcome to the public-facing repo-mirror where I've shared some of the findings 
 
 ## Note on Profanity
 
+### Word:
+- ["Dipshit"](https://www.merriam-webster.com/dictionary/dipshit) || Token length: minimally 7 ASCII-encoded characters.
+#### Semantic Meaning:
+- a stupid or incompetent person.
+
+### Word:
+- ["Asshole"](https://www.merriam-webster.com/dictionary/asshole) || Token length: minimally 7 ASCII-encoded characters.
+#### Semantic Meaning:
+- a stupid, annoying, or detestable person.
+
 I am a professional Genome Scientist with degrees in CS and Biology; both of those disciplines (traditionally anyway, I can't speak for whatever TF went wrong after my convocations) require an understanding of and respect for established data standards, precision in applying terms and classifications, structured communication, thorough documentation and understanding of established "rules" --- and more critically, exceptions.
 
 And also, over 20 years of successful project work in the field, I have been presented with problems that involved string processing, the application of advanced and novel data structures, methods in statistics and probability; my projects since 2005 almost entirely have have a public-facing web resource component --- and I was the sole "full stack" developer on a few of these (US$500,000 USDA-NIFA funded public web resource projects solely delivered by me).
