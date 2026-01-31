@@ -128,8 +128,8 @@ My success rate in achieving these two goals consistently has thus-far been abou
 
 Even a rule as simple as: "never use the word poop" --- which could be enforced as a regex by a packet sniffer like 'snort' directly on the JSON response from the model's API, which they very obviously do on the outputs of Stable Diffusion / Sexy Wet Banana for the word 'boobies' --- will not be consistently enforced in the current Gemini Web UI if the users inputs that text into a settings text element as instructed to do by the model for the explicit purpose of applying that rule. The model will lie to the user about this function. It does not function as a "rules" setting that can be considered to be "enforced" by any standard definition, and again, this is not a computationally hard operation. It is very very simple.
 
-The analogy I have used is if you added "F*ck" to your blacklist in Google Gboard on an Android phone (and here, I'm referring to the pre-January 2026 Gemini-based implementation), you had some assurance that if you wrote an email to your boss "Fred", autocorrect would never allow you to write:
-"Dear F*ck,"
+The analogy I have used is if you added "F%ck" to your blacklist in Google Gboard on an Android phone (and here, I'm referring to the pre-January 2026 Gemini-based implementation), you had some assurance that if you wrote an email to your boss "Fred", autocorrect would never allow you to write:
+"Dear F%ck,"
 ...
 
 The "rules" function in the current Gemini Web app would do that, maybe 50% of the time, based on my observation.
