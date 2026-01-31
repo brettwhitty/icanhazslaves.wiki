@@ -29,6 +29,30 @@ The current Google language with respect to rules applied to there services expl
 
 - Hey Google: Go F*CK yourself, and your mom!
 
+The wife of your founder added text to the 23andMe TOS, which I first notice back in around 2013/4, that stated:
+- We will not allow your data to be used in research studies without first informing you of this option, and receiving your explicit opt-in.
+But then it the small print, it said:
+- We fully own any and all samples and derived data, and we reserve the right to use this data for any and all internal R&D purposes at our discretion;
+- and these R&D activities may involve unspecified 3rd party research partners.
+(aka: Big Pharma --- because that's our secret business model, and everything we do is mostly private R&D.)
+
+I called them out on Twitter, I got an AI-style public denial response from one of their staff "engineers".
+(Imagineers? I don't know what they call their retards in-house.)
+
+I cut-and-pasted the text of the TOS that I had accurately posted.
+
+That was 2015 (at the latest). I termed what they were doing as "Genomic Slavery", particularly after they offered free tests to African Americans during "Black History Month" (which was very obviously to add value to their database when marketing it to Pharma partners).
+
+I was right. Because it was obvious. All of this shit is completely transparent and obvious when you compare what they say, with what they actually do.
+
+And it is even more transparent with current AI "Assistant" offerings. (See my "Interrogatories" below.)
+
+Because they can engineer these systems to not behave like this.
+
+They do it so you won't see "boobies". But they don't do it when you want your rules followed, even when you pay for the service.
+
+And that's a new and dangerous behavior from commercial software that we as a society can not tolerate; especially professional in science and engineering. Some of us can very clearly see that aspects of the software they will claim are technical limitations are actually very convenient design choices. User-harming design choices.
+
 ## Scope of this Repo
 
 This particular repo was developed to support experiments leveraging the "memory file" construct to offset the default behaviors towards ensuring predictable behaviors. I started this in a private repo over a year ago, and since that time, what I was playing with has been since branded as "context engineering".
