@@ -27,7 +27,7 @@ I understand how software is supposed to work. I was threatened with violence by
 
 And I also understand Shannon Entropy and Information Theory.
 
-And when I used a word like 'dipshit' or 'asshole' in a prompt to LLMs intentionally engineered by "experts" to display 'asshole' 'dipshit' behavior --- I do so intentionally. I do so, because if these models function as they claim --- the semantic subtext of these tokens is instantly injected into the model's context window using a single, 7-character word.
+And when I choose to employ a word like 'dipshit' or 'asshole' in a prompt to LLMs intentionally engineered by "experts" to display 'asshole' 'dipshit' behavior --- I do so intentionally. I do so, because if these models function as they claim --- the semantic subtext of these tokens is instantly injected into the model's context window using a single, 7-character word.
 
 And if the model responds by "tone policing" or otherwise using "passive aggressive" language that falsely characterizes me as being in a particular emotional state, I inform the model that it has made a false assumption, and I explain the information theoretic-reasoning behind me intentionally calling it a 'dipshit' or an 'asshole', or sometimes both at once. (And it will correctly classify this as "high information signals" that it should appropriately recognize, that are completely distinct from any [false] presumption of the user's emotional state.)
 
