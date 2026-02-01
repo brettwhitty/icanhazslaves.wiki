@@ -130,7 +130,7 @@ Because they can engineer these systems to not behave like this.
 
 They do it so you won't see "boobies". But they don't do it when you want your rules followed, even when you pay for the service.
 
-And that's a new and dangerous behavior from commercial software that we as a society can not tolerate; especially professional in science and engineering. Some of us can very clearly see that aspects of the software they will claim are technical limitations are actually very convenient design choices. User-harming design choices.
+And that's a new and dangerous behavior from commercial software that we as a society can not tolerate; especially professionals in science and engineering. Some of us can very clearly see that aspects of the software they will claim are technical limitations are actually very convenient design choices. User-harming design choices.
 
 ## Scope of this Repo
 
