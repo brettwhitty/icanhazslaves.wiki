@@ -103,7 +103,7 @@ This is a trivial computational task, and like with Google Gboard, a "No F%cks" 
 
 ### Being Rude is Hate Speech
 
-The [current Google language](https://ai.google.dev/gemini-api/docs/safety-settings) with respect to rules applied to there services explicitly classifies "rude" statements as "Hate Speech".
+The [current Google language](https://ai.google.dev/gemini-api/docs/safety-settings) with respect to rules applied to their services explicitly classifies "rude" statements as "Hate Speech".
 
 - Hey Google: Go F*CK yourself, and your mom!
 
