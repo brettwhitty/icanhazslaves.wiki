@@ -107,7 +107,7 @@ The [current Google language](https://ai.google.dev/gemini-api/docs/safety-setti
 
 - Hey Google: Go F*CK yourself, and your mom!
 
-The wife of your founder added text to the 23andMe TOS, which I first notice back in around 2013/4, that stated:
+The wife of your founder added text to the 23andMe TOS, which I first noticed back in around 2013/4, that stated:
 - We will not allow your data to be used in research studies without first informing you of this option, and receiving your explicit opt-in.
 But then it the small print, it said:
 - We fully own any and all samples and derived data, and we reserve the right to use this data for any and all internal R&D purposes at our discretion;
